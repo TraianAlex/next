@@ -10,7 +10,7 @@ pnpm dev
 bun dev
 ```
 
-https://next-iota-blush.vercel.app/
+
 
 add test
 
